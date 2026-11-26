@@ -1,0 +1,4 @@
+solver,level,reference,interpolation,common_points,MAE_C,RMSE_C,MAX_ABS_DIFF_C
+FEM,coarse,very_fine_FEM,tetrahedral_barycentric,756,0.154832845714564,0.2238058398305703,1.9497437489830531
+FEM,medium,very_fine_FEM,tetrahedral_barycentric,756,0.07142491824237931,0.09643473369785557,0.6737948390098865
+FEM,fine,very_fine_FEM,tetrahedral_barycentric,756,0.02134384028485841,0.02979209524777614,0.2304719831671065

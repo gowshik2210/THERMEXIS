@@ -1,0 +1,22 @@
+{
+    "solver": "FVM",
+    "status": "SUCCESS",
+    "completed_at_utc": "2026-11-26T09:45:28.579018+00:00",
+    "csv_path": "results\\fvm_temperature.csv",
+    "grid_spacing_mm": null,
+    "row_count": 952,
+    "metrics": {
+        "STATUS": "SUCCESS",
+        "SOLVER": "FVM",
+        "MIN_TEMP": 25.9015235,
+        "MAX_TEMP": 99.1210777,
+        "AVG_TEMP": 62.89048633,
+        "RESIDUAL": 0.0,
+        "ITERATIONS": 14356.0,
+        "TIME_MS": 7605.4164,
+        "HOT_HEAT_W": 118.41060276,
+        "COLD_HEAT_W": 118.41061021,
+        "HEAT_BALANCE_ERROR_PERCENT": 6.3e-06,
+        "CSV": "results\\fvm_temperature.csv"
+    }
+}

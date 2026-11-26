@@ -1,0 +1,25 @@
+{
+    "solver": "FDM",
+    "status": "SUCCESS",
+    "completed_at_utc": "2026-11-26T09:45:31.993438+00:00",
+    "csv_path": "results\\fdm_temperature.csv",
+    "grid_spacing_mm": 10.0,
+    "row_count": 150,
+    "metrics": {
+        "STATUS": "SUCCESS",
+        "SOLVER": "FDM",
+        "MIN_TEMP": 27.7944859,
+        "MAX_TEMP": 97.2055141,
+        "AVG_TEMP": 62.5,
+        "RESIDUAL": 0.0,
+        "ITERATIONS": 49.0,
+        "TIME_MS": 3.8455,
+        "NX": 10.0,
+        "NY": 10.0,
+        "NZ": 2.0,
+        "HOT_HEAT_W": 118.25174891,
+        "COLD_HEAT_W": 118.25174891,
+        "HEAT_BALANCE_ERROR_PERCENT": 0.0,
+        "CSV": "results\\fdm_temperature.csv"
+    }
+}

@@ -1,0 +1,5 @@
+level,target_size_mm,nodes,tetrahedra,mesh_file,hot_faces,cold_faces,insulated_faces
+coarse,10.0,325,952,results\convergence\coarse\l_shape_mesh.msh,1,1,6
+medium,7.0,873,3058,results\convergence\medium\l_shape_mesh.msh,1,1,6
+fine,4.0,2905,12055,results\convergence\fine\l_shape_mesh.msh,1,1,6
+very_fine,2.5,9640,45904,results\convergence\very_fine\l_shape_mesh.msh,1,1,6

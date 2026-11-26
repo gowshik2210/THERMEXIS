@@ -1,0 +1,19 @@
+{
+    "solver": "FEM",
+    "status": "SUCCESS",
+    "completed_at_utc": "2026-11-26T09:45:17.037215+00:00",
+    "csv_path": "results\\fem_temperature.csv",
+    "grid_spacing_mm": null,
+    "row_count": 325,
+    "metrics": {
+        "STATUS": "SUCCESS",
+        "SOLVER": "FEM",
+        "MIN_TEMP": 25.0,
+        "MAX_TEMP": 100.0,
+        "AVG_TEMP": 62.75448775,
+        "RESIDUAL": 0.0,
+        "ITERATIONS": 60.0,
+        "TIME_MS": 34.545,
+        "CSV": "results\\fem_temperature.csv"
+    }
+}

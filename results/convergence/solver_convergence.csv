@@ -1,0 +1,11 @@
+solver,level,mesh_nodes,tetrahedra,csv_rows,csv_path,status
+FEM,coarse,325,952,325,results\convergence\solver_runs\coarse\fem_temperature.csv,SAVED
+FVM,coarse,325,952,952,results\convergence\solver_runs\coarse\fvm_temperature.csv,SAVED
+FDM,coarse,325,952,150,results\convergence\solver_runs\coarse\fdm_10mm.csv,SAVED
+FEM,medium,873,3058,873,results\convergence\solver_runs\medium\fem_temperature.csv,SAVED
+FVM,medium,873,3058,3058,results\convergence\solver_runs\medium\fvm_temperature.csv,SAVED
+FDM,medium,873,3058,1200,results\convergence\solver_runs\medium\fdm_5mm.csv,SAVED
+FEM,fine,2905,12055,2905,results\convergence\solver_runs\fine\fem_temperature.csv,SAVED
+FVM,fine,2905,12055,12055,results\convergence\solver_runs\fine\fvm_temperature.csv,SAVED
+FDM,fine,2905,12055,9600,results\convergence\solver_runs\fine\fdm_2_5mm.csv,SAVED
+FEM,very_fine,9640,45904,9640,results\convergence\solver_runs\very_fine\fem_temperature.csv,SAVED

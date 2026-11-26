@@ -1,0 +1,7 @@
+solver,level,successful_runs,median_solver_time_ms,median_wall_time_ms,median_sampled_peak_rss_mb,maximum_sampled_peak_rss_mb,maximum_heat_balance_error_percent
+FDM,coarse,3,4.3982,32.3662,4.207,5.449,0.0
+FEM,coarse,3,38.0398,83.623,6.02,6.051,
+FVM,coarse,3,4895.9766,4927.6009,6.887,6.891,6.3e-06
+FDM,medium,3,41.7122,76.0979,5.785,5.859,0.0
+FEM,medium,3,80.3684,126.6884,7.336,7.344,
+FVM,medium,3,23406.9813,23455.1675,9.293,9.297,2e-08
